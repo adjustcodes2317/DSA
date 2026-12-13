@@ -1,5 +1,5 @@
 
-SELECT product_id 
-FROM Products 
-WHERE low_fats='Y' 
-AND recyclable='Y';
+SELECT P.product_id 
+FROM Products P
+WHERE P.low_fats='Y' 
+AND P.recyclable='Y';
